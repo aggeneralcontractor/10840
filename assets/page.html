@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Owner Portal · AG General Contractor</title>
+<!-- Shared page for every project portal. Do not edit inside a project folder: edit assets/page.html and run tools/sync_pages.py -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/portal.css?v=2">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="topbar"><img src="../assets/logo.png" alt="AG General Contractor"><span class="asof" id="asof"></span></div>
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-t="overview" aria-selected="true">Overview</button>
+      <button role="tab" data-t="progress">Weekly progress</button>
+      <button role="tab" data-t="budget">Budget</button>
+      <button role="tab" data-t="capital">Capital calls</button>
+      <button role="tab" data-t="payments" hidden>Payments</button>
+      <button role="tab" data-t="inspections">Inspections</button>
+      <button role="tab" data-t="site">Site</button>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <div class="eyebrow">Owner portal</div>
+    <h1 id="pname"></h1>
+    <div class="sub" id="psub"></div>
+    <div class="facts" id="facts"></div>
+  </div>
+
+  <section class="panel on" id="overview">
+    <h2>Where the project stands</h2>
+    <div class="kpis" id="kpis"></div>
+    <div class="grid2" style="margin-top:16px">
+      <div class="prog" id="progbars"></div>
+      <div class="card">
+        <div class="colhead">This week · <span id="wkdate"></span></div>
+        <ul class="list" id="wkdone"></ul>
+        <div style="margin-top:14px" class="small">Next: <span id="wknext" class="muted"></span></div>
+        <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn" data-go="progress">Weekly history</button>
+          <a class="btn ghost" id="tourbtn" target="_blank" rel="noopener">Virtual tour</a>
+        </div>
+      </div>
+    </div>
+    <h2>Paid to date, week by week</h2>
+    <div class="card"><div class="chart" id="trend"></div>
+      <div class="legend"><span><i style="background:var(--red)"></i>Paid to date</span><span><i style="background:var(--concrete)"></i>Physical progress</span></div>
+    </div>
+    <h2 id="photos1h">Latest from the site</h2>
+    <div class="photos" id="photos1"></div>
+  </section>
+
+  <section class="panel" id="progress">
+    <h2>Weekly updates</h2>
+    <p class="muted" style="margin-top:-6px">Tap a week to see the full update.</p>
+    <div id="weeks"></div>
+  </section>
+
+  <section class="panel" id="budget">
+    <h2>Budget summary</h2>
+    <div class="kpis" id="bkpis"></div>
+    <h2>Budget vs. paid by trade</h2>
+    <div class="card"><div class="chart" id="divchart"></div>
+      <div class="legend"><span><i style="background:var(--carbon)"></i>Projected cost</span><span><i style="background:var(--red)"></i>Paid to date</span></div>
+    </div>
+    <h2>Detail by division</h2>
+    <div class="filters" id="bfilters">
+      <button class="chip on" data-f="all">All trades</button>
+      <button class="chip" data-f="dev">Over budget</button>
+      <button class="chip" data-f="co">With change orders</button>
+      <button class="chip" data-f="open">Not started</button>
+    </div>
+    <div class="tablewrap"><table id="btable"></table></div>
+    <p class="small" style="margin-top:10px">Click a division to see its line items. Change orders are already included in the adjusted estimate.</p>
+  </section>
+
+  <section class="panel" id="capital">
+    <h2>Capital calls</h2>
+    <div class="kpis" id="ckpis"></div>
+    <h2>Amount per call</h2>
+    <div class="card"><div class="chart" id="ccchart"></div></div>
+    <h2>History</h2>
+    <div class="tablewrap"><table id="cctable"></table></div>
+  </section>
+
+  <section class="panel" id="payments" hidden>
+    <h2>Payments</h2>
+    <div class="kpis" id="pkpis"></div>
+    <h2>Detail</h2>
+    <div class="filters" id="pfilters"></div>
+    <div class="tablewrap"><table id="ptable"></table></div>
+    <p class="small" style="margin-top:10px">Payments made and capital received, as recorded in the project financial report.</p>
+  </section>
+
+  <section class="panel" id="inspections">
+    <h2>Permit inspections</h2>
+    <div class="kpis" id="ikpis"></div>
+    <h2>Status by trade</h2>
+    <div class="filters" id="ifilters"></div>
+    <div class="tablewrap"><table id="itable"></table></div>
+  </section>
+
+  <section class="panel" id="site">
+    <h2 class="tourblock">Virtual tour</h2>
+    <div class="tour tourblock"><div class="muted">360° walkthrough of the house, updated regularly from the site.</div><a class="btn" id="tourbtn2" target="_blank" rel="noopener">Open virtual tour</a></div>
+    <h2>Site photos</h2>
+    <div class="photos" id="photos2"></div>
+    <h2 class="reportsblock">Monthly construction reports</h2>
+    <div class="card reportsblock" id="reports"></div>
+  </section>
+</div>
+
+<footer><div class="wrap">
+  <div class="tag">Experience the Art of Construction</div>
+  <div style="margin-top:8px">AG General Contractor, LLC · CGC 1528728 · 1385 Coral Way STE 202, Miami, FL · T. 305 397 9030 · info@agdmiami.com</div>
+  <div style="margin-top:6px">Figures come from the project financial report and are updated weekly. Physical progress is the site team's estimate.</div>
+</div></footer>
+
+<div class="lightbox" id="lb"><img alt=""><p></p></div>
+
+<script src="data.js"></script>
+<script src="../assets/portal.js?v=2"></script>
+</body>
+</html>
