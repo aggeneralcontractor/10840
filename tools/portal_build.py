@@ -52,7 +52,8 @@ def financial(rows):
         if re.fullmatch(r'\d{2}', c):
             cur = [c, label, round(num(r[3])), round(num(r[4])), round(num(r[6])), round(num(r[9])), []]
             divs.append(cur)
-        elif cur and re.fullmatch(r'\d+(\.\d+)+', c):
+        # only X.Y lines of this division: 3.3.1 is already inside 3.3, and 99.1 (GC Fee) has its own summary row
+        elif cur and re.fullmatch(r'\d+\.\d+', c) and c.split('.')[0].zfill(2) == cur[0]:
             est, cost, paid = num(r[3]), num(r[6]), num(r[9])
             if est or cost or paid: cur[6].append([label, round(est), round(cost), round(paid)])
     missing = [k for k in ('construction', 'gc_fee', 'grand') if k not in summ]
