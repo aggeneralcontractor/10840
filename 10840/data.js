@@ -15,10 +15,10 @@ window.D = {
 "pm": "Cristobal Carey / Felipe Molinos",
 "super": "Mauricio Ordoñez",
 "architect_pm": "Nicolas Somerhoff",
-"as_of": "December 11, 2026",
+"as_of": "December 18, 2026",
 "cupix": "https://agdmiami.cupix.works/sv/pxsanh",
 "physical_progress": 52,
-"account_balance": 223475
+"account_balance": 113333
 },
 "divs": [
 [
@@ -225,7 +225,7 @@ window.D = {
 236080,
 20410,
 256490,
-96960,
+161870,
 [
 [
 "Plumbing Permits Fees",
@@ -237,7 +237,7 @@ window.D = {
 "Plumbing Contractor",
 130000,
 142910,
-52000
+116910
 ],
 [
 "Water Heaters",
@@ -355,7 +355,7 @@ window.D = {
 435893,
 0,
 435893,
-198934,
+198969,
 [
 [
 "Partition Contractor",
@@ -373,7 +373,7 @@ window.D = {
 "Partitions Materials & Extras",
 15000,
 15000,
-3247
+3282
 ]
 ]
 ],
@@ -467,7 +467,7 @@ window.D = {
 101093,
 0,
 101093,
-21504,
+21601,
 [
 [
 "Shower Tiles Contractor",
@@ -491,7 +491,7 @@ window.D = {
 "Bathroom Fixtures & Accessories",
 36378,
 36378,
-21504
+21601
 ],
 [
 "Mirrors",
@@ -649,19 +649,19 @@ window.D = {
 84280,
 0,
 84280,
-10990,
+12080,
 [
 [
 "Paint Exterior Contractor",
 73600,
 73600,
-10690
+11580
 ],
 [
 "Paint & Primer Materials",
 9805,
 9805,
-300
+500
 ],
 [
 "Paint Materials & Extras",
@@ -709,13 +709,13 @@ window.D = {
 262435,
 0,
 262435,
-9065,
+53234,
 [
 [
 "Landscape Contractor",
 106019,
 106019,
-8315
+52484
 ],
 [
 "Irrigation System",
@@ -814,14 +814,14 @@ window.D = {
 "Temporary Equipment & Services",
 5220,
 0,
-5341,
-3334,
+5220,
+3175,
 [
 [
 "Temporary Toilet & Sanitary",
 2430,
-2551,
-2551
+2430,
+2391
 ],
 [
 "Utilities",
@@ -864,8 +864,8 @@ window.D = {
 "estimate": 4748252,
 "co": 109825,
 "adjusted": 4858077,
-"cost": 4920896,
-"paid": 2760560
+"cost": 4920775,
+"paid": 2870701
 },
 "gc_fee": {
 "estimate": 688254,
@@ -876,9 +876,9 @@ window.D = {
 "grand": {
 "estimate": 5436506,
 "adjusted": 5546331,
-"cost": 5609150,
-"paid": 3149323,
-"balance": 2459827
+"cost": 5609029,
+"paid": 3259465,
+"balance": 2349564
 },
 "capital": [
 [
@@ -931,8 +931,25 @@ window.D = {
 ]
 ],
 "cc_total": 3372798,
-"cc_balance": 2236352,
+"cc_balance": 2236231,
 "weeks": [
+{
+"date": "Dec 18, 2026",
+"paid": 3259464.88,
+"balance": 113333.44,
+"progress": 52,
+"done": [
+"Septic tank drain field excavation continues.",
+"Stucco work continues."
+],
+"next": [
+"Elevator electrical rough-in.",
+"Gas rough-in begins."
+],
+"after": [
+"Wall insulation installation."
+]
+},
 {
 "date": "Dec 11, 2026",
 "paid": 3149323.21,
@@ -1205,7 +1222,7 @@ window.D = {
 "Building",
 "Window / door final",
 "Pending",
-"Anchors approved Oct 27, 2026"
+"Window/building anchors approved 10/27/2026"
 ],
 [
 "Building",
@@ -1446,9 +1463,42 @@ window.D = {
 "Building",
 "Pending",
 ""
+],
+[
+"Demolition",
+"Zoning inspection",
+"Approved",
+"Feb 17, 2026"
+],
+[
+"Demolition",
+"Final inspection",
+"Approved",
+"Feb 20, 2026"
+],
+[
+"Railings",
+"Railing final",
+"Pending",
+""
 ]
 ],
 "photos": [
+[
+"photos/dec-16-2026-septic-drain-field-chambers-laid-out-next-to-the.jpg",
+"Septic drain field chambers laid out next to the new tank",
+"Dec 16, 2026"
+],
+[
+"photos/dec-16-2026-drain-field-excavation-in-the-backyard.jpg",
+"Drain field excavation in the backyard",
+"Dec 16, 2026"
+],
+[
+"photos/dec-16-2026-side-elevation-with-scaffolding-for-stucco.jpg",
+"Side elevation with scaffolding for stucco",
+"Dec 16, 2026"
+],
 [
 "photos/facade_dec10.jpg",
 "Front elevation, stucco in progress",
@@ -1472,21 +1522,6 @@ window.D = {
 [
 "photos/elec_panels_dec.jpg",
 "Electrical and lighting control panels, rough-in",
-"Dec 2026"
-],
-[
-"photos/hvac_ducts_dec.jpg",
-"HVAC ductwork and ceiling framing",
-"Dec 2026"
-],
-[
-"photos/plumb_valves_dec.jpg",
-"Shower valves, plumbing rough-in",
-"Dec 2026"
-],
-[
-"photos/lv_wiring_dec.jpg",
-"Electrical and low voltage wiring",
 "Dec 2026"
 ]
 ],
